@@ -90,9 +90,10 @@ BuildRequires:	pkgconfig(tbb)
 BuildRequires:	pkgconfig(tinfo)
 BuildRequires:	pkgconfig(xi)
 BuildRequires:	pkgconfig(zlib)
-# Boost.Iostreams 1.93's CMake config requires BZip2 and links -llzma.
+# Boost.Iostreams 1.93's CMake config requires BZip2 and links -llzma and -lzstd.
 BuildRequires:	pkgconfig(bzip2)
 BuildRequires:	pkgconfig(liblzma)
+BuildRequires:	pkgconfig(libzstd)
 BuildRequires:	rpm-memory-constraints
 %if %{with ax}
 BuildRequires:	cmake(llvm)
